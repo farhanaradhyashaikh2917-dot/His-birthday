@@ -1,0 +1,537 @@
+img {
+  width: 200px;
+  border-radius: 15px;
+}
+body {
+  background-color: #ffe6f0;
+  font-family: cursive;
+  text-align: center;
+}
+
+
+/* GRID LAYOUT */
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 15px;
+  padding: 10px;
+}
+
+/* IMAGE STYLE */
+.gallery img {
+  width: 100%;
+  border-radius: 15px;
+}
+body {
+  background: linear-gradient(to bottom, #ffe6f0, #ffd6eb);
+  font-family: cursive;
+  margin: 0;
+  padding: 0;
+}
+
+/* GRID */
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+  padding: 10px;
+}
+
+/* IMAGE CONTAINER */
+.gallery img {
+  width: 100%;
+  height: 110px;
+  object-fit: cover;
+  border-radius: 12px;
+  transition: 0.3s;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.2);
+}
+
+/* HOVER GLOW ✨ */
+.gallery img:hover {
+  transform: scale(1.08);
+  box-shadow: 0 0 15px pink;
+}
+
+/* FULL SCREEN VIEW 🔥 */
+.fullscreen {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.9);
+  display: none;
+  justify-content: center;
+  align-items: center;
+}
+
+.fullscreen img {
+  width: 90%;
+  height: auto;
+  border-radius: 15px;
+}
+overflow-x: hidden
+.timeline {
+  position: relative;
+  max-width: 100%;
+  margin: 30px auto;
+}
+
+/* CENTER LINE */
+.timeline::after {
+  content: '';
+  position: absolute;
+  width: 4px;
+  background: linear-gradient(pink, hotpink);
+  top: 0;
+  bottom: 0;
+  left: 50%;
+}
+
+/* EVENT BLOCK */
+.event {
+  padding: 15px;
+  position: relative;
+  width: 50%;
+  opacity: 0;
+  transform: translateY(40px);
+  transition: 0.6s;
+}
+
+/* SHOW ANIMATION */
+.event.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* LEFT & RIGHT */
+.left { left: 0; }
+.right { left: 50%; }
+
+/* CONTENT BOX */
+.content {
+  background: #fff0f5;
+  padding: 10px;
+  border-radius: 12px;
+  box-shadow: 0 0 15px rgba(255,105,180,0.4);
+}
+
+/* IMAGES */
+.event img {
+  width: 100%;
+  height: 120px;
+  object-fit: cover;
+  border-radius: 12px;
+  margin-bottom: 5px;
+  transition: 0.3s;
+}
+
+/* HOVER ZOOM 🔥 */
+.event img:hover {
+  transform: scale(1.05);
+}
+
+/* TEXT */
+.event h3 {
+  color: #ff4da6;
+  margin: 0;
+}
+
+.event p {
+  font-size: 14px;
+  margin-top: 5px;
+}
+body {
+  margin: 0;
+  padding: 0;
+  font-family: cursive;
+  background: linear-gradient(to bottom, #ffe6f0, #ffd6eb);
+}
+
+/* 💌 LOVE LETTER */
+#loveText {
+  text-align: center;
+  color: #ff4da6;
+  padding: 20px;
+  font-size: 18px;
+  line-height: 1.6;
+}
+
+/* 💖 TIMELINE */
+.timeline {
+  position: relative;
+  margin: 30px;
+}
+
+.timeline::after {
+  content: '';
+  position: absolute;
+  width: 3px;
+  background: pink;
+  top: 0;
+  bottom: 0;
+  left: 50%;
+}
+
+.event {
+  width: 50%;
+  padding: 10px;
+  position: relative;
+}
+
+.left { left: 0; }
+.right { left: 50%; }
+
+.content {
+  background: #fff0f5;
+  padding: 10px;
+  border-radius: 12px;
+  box-shadow: 0 0 15px rgba(255,105,180,0.3);
+}
+
+/* 📸 GALLERY GRID */
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+  padding: 10px;
+}
+
+/* 💅 PINTEREST AESTHETIC IMAGES */
+.gallery img {
+  width: 100%;
+  object-fit: cover;
+
+  border-radius: 15px;
+  background: white;
+  padding: 5px;
+
+  box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+  transition: 0.3s;
+}
+
+/* 📏 RANDOM HEIGHTS (Pinterest vibe) */
+.gallery img:nth-child(odd) {
+  height: 100px;
+}
+
+.gallery img:nth-child(even) {
+  height: 130px;
+}
+
+/* ✨ HOVER EFFECT */
+.gallery img:hover {
+  transform: scale(1.08);
+  box-shadow: 0 0 15px pink;
+}
+
+/* 💖 FULLSCREEN VIEW */
+.fullscreen {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.9);
+  display: none;
+  justify-content: center;
+  align-items: center;
+}
+
+.fullscreen img {
+  width: 90%;
+  border-radius: 15px;
+}
+.love-reasons, .little-things, .memories, .promises, .ending {
+  margin: 20px;
+  padding: 15px;
+  background: #fff0f5;
+  border-radius: 15px;
+  box-shadow: 0 0 10px rgba(255,105,180,0.3);
+}
+
+h2 {
+  color: #ff4da6;
+  text-align: center;
+}
+.ending {
+  text-align: center;
+  margin: 30px;
+}
+
+/* 💖 EACH BOX */
+.box {
+  padding: 12px;
+  margin: 10px auto;
+  width: fit-content;
+
+  border-radius: 15px;
+  font-size: 16px;
+
+  color: #fff;
+  font-weight: bold;
+}
+
+/* 🌈 DIFFERENT COLORS */
+.box:nth-child(2) {
+  background: #ff4da6; /* pink */
+}
+
+.box:nth-child(3) {
+  background: #ff85c1; /* light pink */
+}
+
+.box:nth-child(4) {
+  background: #ff66cc; /* magenta */
+}
+
+.box:nth-child(5) {
+  background: #ff99dd; /* soft pastel */
+}
+
+/* ✨ HOVER GLOW */
+.box:hover {
+  transform: scale(1.05);
+  transition: 0.3s;
+  box-shadow: 0 0 15px rgba(255,105,180,0.6);
+}
+body {
+  margin: 0;
+  padding: 0;
+  font-family: cursive;
+
+  background: linear-gradient(to bottom, #fff9c4, #ffe082, #ffd54f);
+  overflow-x: hidden;
+}
+.butterflies span {
+  position: fixed;
+  top: 100vh;
+  animation: fly 12s linear infinite;
+  opacity: 0.8;
+  pointer-events: none;
+}
+
+/* 🦋 DIFFERENT SIZES + COLORS */
+
+.butterflies span:nth-child(1) {
+  left: 5%;
+  font-size: 40px;
+  filter: hue-rotate(0deg) drop-shadow(0 0 10px pink);
+}
+
+.butterflies span:nth-child(2) {
+  left: 15%;
+  font-size: 60px;
+  filter: hue-rotate(60deg) drop-shadow(0 0 12px gold);
+}
+
+.butterflies span:nth-child(3) {
+  left: 30%;
+  font-size: 35px;
+  filter: hue-rotate(120deg) drop-shadow(0 0 10px violet);
+}
+
+.butterflies span:nth-child(4) {
+  left: 50%;
+  font-size: 70px;
+  filter: hue-rotate(180deg) drop-shadow(0 0 15px cyan);
+}
+
+.butterflies span:nth-child(5) {
+  left: 65%;
+  font-size: 45px;
+  filter: hue-rotate(240deg) drop-shadow(0 0 10px purple);
+}
+
+.butterflies span:nth-child(6) {
+  left: 75%;
+  font-size: 55px;
+  filter: hue-rotate(300deg) drop-shadow(0 0 12px hotpink);
+}
+
+.butterflies span:nth-child(7) {
+  left: 85%;
+  font-size: 30px;
+  filter: hue-rotate(90deg) drop-shadow(0 0 8px lightgreen);
+}
+
+.butterflies span:nth-child(8) {
+  left: 95%;
+  font-size: 65px;
+  filter: hue-rotate(200deg) drop-shadow(0 0 14px skyblue);
+}
+
+/* ✨ FLOAT ANIMATION */
+@keyframes fly {
+  0% {
+    transform: translateY(0) translateX(0);
+  }
+  50% {
+    transform: translateY(-50vh) translateX(40px);
+  }
+  100% {
+    transform: translateY(-110vh) translateX(-40px);
+  }
+}
+body {
+  margin: 0;
+  padding: 0;
+  font-family: cursive;
+
+  background: linear-gradient(135deg, #fff9c4, #ffe082, #ffd54f, #fff176);
+  overflow-x: hidden;
+}
+.hearts span {
+  position: fixed;
+  top: 100vh;
+  font-size: 25px;
+  animation: floatHearts 10s linear infinite;
+  opacity: 0.7;
+  pointer-events: none;
+}
+
+/* ❤️ Different positions */
+.hearts span:nth-child(1) { left: 10%; font-size: 20px; }
+.hearts span:nth-child(2) { left: 30%; font-size: 30px; }
+.hearts span:nth-child(3) { left: 50%; font-size: 18px; }
+.hearts span:nth-child(4) { left: 70%; font-size: 28px; }
+.hearts span:nth-child(5) { left: 90%; font-size: 22px; }
+
+/* 💫 Glow */
+.hearts span {
+  filter: drop-shadow(0 0 8px pink);
+}
+
+/* ✨ Animation */
+@keyframes floatHearts {
+  0% {
+    transform: translateY(0);
+  }
+  100% {
+    transform: translateY(-110vh);
+  }
+}
+.butterflies span {
+  position: fixed;
+  top: 100vh;
+  animation: fly 12s linear infinite;
+  opacity: 0.8;
+  pointer-events: none;
+}
+
+/* Sizes + colors */
+.butterflies span:nth-child(1) { left: 5%; font-size: 40px; filter: hue-rotate(0deg) drop-shadow(0 0 10px pink); }
+.butterflies span:nth-child(2) { left: 20%; font-size: 60px; filter: hue-rotate(60deg) drop-shadow(0 0 12px gold); }
+.butterflies span:nth-child(3) { left: 35%; font-size: 35px; filter: hue-rotate(120deg) drop-shadow(0 0 10px violet); }
+.butterflies span:nth-child(4) { left: 50%; font-size: 70px; filter: hue-rotate(180deg) drop-shadow(0 0 15px cyan); }
+.butterflies span:nth-child(5) { left: 65%; font-size: 45px; filter: hue-rotate(240deg) drop-shadow(0 0 10px purple); }
+.butterflies span:nth-child(6) { left: 80%; font-size: 55px; filter: hue-rotate(300deg) drop-shadow(0 0 12px hotpink); }
+
+/* Movement */
+@keyframes fly {
+  0% {
+    transform: translateY(0) rotate(0deg);
+  }
+  50% {
+    transform: translateY(-50vh) translateX(40px) rotate(180deg);
+  }
+  100% {
+    transform: translateY(-110vh) translateX(-40px) rotate(360deg);
+  }
+}
+body {
+  position: relative;
+  overflow-x: hidden;
+}
+body {
+  margin: 0;
+  padding: 0;
+  font-family: cursive;
+
+  /* 💛 yellow base */
+  background-color: #fff9c4;
+
+  /* 💖 heart pattern overlay */
+  background-image: 
+    radial-gradient(circle at 20px 20px, #ffb6c1 8px, transparent 9px),
+    radial-gradient(circle at 60px 60px, #ffc0cb 8px, transparent 9px);
+
+  background-size: 80px 80px;
+}
+background-image: 
+  radial-gradient(circle at 20px 20px, #ff80ab 10px, transparent 11px),
+  radial-gradient(circle at 60px 60px, #ff4081 10px, transparent 11px);
+  background-image: 
+  radial-gradient(circle at 20px 20px, rgba(255,182,193,0.5) 8px, transparent 9px),
+  radial-gradient(circle at 60px 60px, rgba(255,192,203,0.5) 8px, transparent 9px);
+  body {
+  margin: 0;
+  padding: 0;
+  font-family: cursive;
+
+  /* 💛 darker yellow gradient */
+  background: linear-gradient(135deg, #ffd54f, #ffca28, #ffc107);
+
+  /* 💖 heart pattern overlay */
+  background-image: 
+    radial-gradient(circle at 20px 20px, rgba(255,182,193,0.6) 10px, transparent 11px),
+    radial-gradient(circle at 60px 60px, rgba(255,105,180,0.5) 10px, transparent 11px);
+
+  background-size: 80px 80px;
+}
+rgba(255,105,180,0.8)
+background-size: 90px 90px;
+body {
+  margin: 0;
+  padding: 0;
+  font-family: cursive;
+
+  /* 💛 ACTUAL darker warm yellow */
+  background-color: #f4b400;
+
+  /* 💫 soft gradient overlay */
+  background-image:
+    linear-gradient(135deg, rgba(255, 214, 0, 0.6), rgba(255, 193, 7, 0.8)),
+
+    /* 💖 HEART SHAPES (real shape illusion) */
+    radial-gradient(circle at 30px 30px, #ff8fb1 12px, transparent 13px),
+    radial-gradient(circle at 60px 60px, #ff5c8a 12px, transparent 13px);
+
+  background-size: cover, 90px 90px, 90px 90px;
+}
+#loveText {
+  color: #5a0f1c; /* 🍷 deep maroon */
+
+  font-family: 'Caveat', cursive;
+  font-size: 18px; /* 👈 smaller + cleaner */
+  line-height: 1.8;
+
+  background: rgba(200, 200, 200, 0.25); /* 🌫️ greyish aesthetic */
+  padding: 20px;
+  margin: 20px;
+
+  border-radius: 20px;
+  border: 2px solid #8b1e3f;
+
+  box-shadow: 0 0 15px rgba(0,0,0,0.15);
+
+  letter-spacing: 1px;
+}
+#loveText {
+  color: #5a0f1c;
+
+  font-family: 'Caveat', cursive;
+  font-size: 18px;
+  line-height: 1.8;
+
+  background: rgba(220, 220, 220, 0.3); /* 👈 THIS is the inside color */
+
+  padding: 20px;
+  margin: 20px;
+
+  border-radius: 20px;
+  border: 2px solid #8b1e3f;
+
+  backdrop-filter: blur(6px);
+}
